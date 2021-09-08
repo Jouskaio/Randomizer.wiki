@@ -44,6 +44,5 @@ How to use it :
 
 # Tips
 
-[Install a package](TIPS-Install-a-package)
-
-[Launch Screen with SwiftUI](https://betterprogramming.pub/launch-screen-with-swiftui-bd2958771f3b)
+*[Install a package](TIPS-Install-a-package)
+*[Launch Screen with SwiftUI](https://betterprogramming.pub/launch-screen-with-swiftui-bd2958771f3b)
