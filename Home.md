@@ -32,4 +32,4 @@ How to use it :
 
 # Tips
 
-[Install a package](TIPS-Install_a_package)
+[Install a package](TIPS-Install-a-package)
