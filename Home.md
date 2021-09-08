@@ -18,7 +18,7 @@ Source : [NSlogger](https://github.com/fpillet/NSLogger)
 For this case, I will use a variant of this projet : [krugazor/NSlogger](https://github.com/krugazor/NSLogger) which has different steps to install it.
 
 Steps :
-* Go in `xcodeproj` > Swift Package and add the link to the repertory https://github.com/krugazor/NSLogger
+* Go in `xcodeproj` > `Swift Package` and add the link to the repertory https://github.com/krugazor/NSLogger
 * Check if NSLogger is present in `Build Phases`, `Dependancies` and `Link Binary With Librairies`
 * Do an `Import NSLogger` in files when a want to print something
 * Replace all `print()`by `Logger.shared.log(.app, .debug, "Message")`
