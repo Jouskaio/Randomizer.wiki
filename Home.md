@@ -42,4 +42,4 @@ How to use it :
 
 * [Install a package](TIPS-Install-a-package)
 * [Launch Screen with SwiftUI](https://betterprogramming.pub/launch-screen-with-swiftui-bd2958771f3b)
-* [Install font](https://danielbernal.co/stretched-launch-screen-images-in-swiftui-the-fix/)
+* [Install font](https://betterprogramming.pub/swiftui-basics-importing-custom-fonts-b6396d17424d)
