@@ -19,7 +19,7 @@ For this case, I will use a variant of this projet : [krugazor/NSlogger](https:/
 
 Steps :
 * Go in `xcodeproj` > `Swift Package` and add the link to the repertory https://github.com/krugazor/NSLogger
-* Check if NSLogger is present in `Build Phases`, `Dependancies` and `Link Binary With Librairies`
+* Check if NSLogger is present in `Build Phases` > `Dependancies` and `Link Binary With Librairies`
 * Do an `Import NSLogger` in files when a want to print something
 * Replace all `print()`by `Logger.shared.log(.app, .debug, "Message")`
 * Download the application on the first source on GiHub
