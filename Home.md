@@ -29,3 +29,7 @@ How to use it :
 * `/// description` —> placé au-dessus ou à droite d’une structure/function/variable, elle permet de la documenter
 * `/// - parameter:x` —> documenter le paramètre x
 * `/// - returns` —> documenter la sortie d’une fonction
+
+# Tips
+
+[Install a package](TIPS - Install a package)
