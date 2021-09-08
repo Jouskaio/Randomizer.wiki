@@ -1,0 +1,25 @@
+Welcome to the Randomizer wiki! Here's all informations et documentation about the code.
+
+# Methodology
+
+To optimize your code et increase the quality of your work, see all the tools used for this project.
+
+## SwiftLint
+
+Today, XCode make a review dynamically to prevent error and warning in order to optimize your code. But to respect all conventions for the development, the tools SwiftLint will add some rules.
+Source : [SwiftLint](https://github.com/realm/SwiftLint)
+
+## NSLogger
+
+We can all agree that the console log of Xcode is well.. optimizable. To visualize and filter all the log, this application will help you in you work. Be careful about the nomenclature.
+
+Source : [NSlogger](https://github.com/fpillet/NSLogger)
+
+## Jazzy
+
+The last one but not the least, the auto-generator of documentation Jazzy. This feature work with gem and will be your new god when you will have an heavy application. By respecting its syntax you will have a documentation actualized every time you want to have a look on all your features.
+
+Source : [Jazzy](https://github.com/realm/jazzy)
+
+To install the first time : `gem install jazzy` then `jazzy`
+To activate : `jazzy —build-tool-arguments -sheme,Randomizer`
