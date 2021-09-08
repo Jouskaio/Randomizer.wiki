@@ -23,7 +23,7 @@ Source : [Jazzy](https://github.com/realm/jazzy)
 
 To install the first time : `gem install jazzy` then `jazzy`
 
-To activate : `jazzy //—build-tool-arguments -sheme,Randomizer`
+To activate : `jazzy`
 
 How to use it : 
 * `/// description` —> placé au-dessus ou à droite d’une structure/function/variable, elle permet de la documenter
