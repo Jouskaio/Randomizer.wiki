@@ -1,6 +1,6 @@
 Welcome to the Randomizer wiki! Here's all informations et documentation about the code.
 
-# Methodology
+# 💯 Methodology
 
 To optimize your code et increase the quality of your work, see all the tools used for this project.
 
@@ -57,7 +57,7 @@ How to use it :
 * `/// - parameter:x` —> documenter le paramètre x
 * `/// - returns` —> documenter la sortie d’une fonction
 
-# Tips
+# 👍 Tips
 
 * [Install a package](TIPS-Install-a-package)
 * [Launch Screen with SwiftUI](https://betterprogramming.pub/launch-screen-with-swiftui-bd2958771f3b)
